@@ -1,0 +1,26 @@
+불린타입 `_Bool` 은 C99에서 정의됐다. `1` 과 `0`으로 표현되며 1바이트를 차지한다.
+
+하위 호환을 위해 `_Bool`로 정의됐지만, [[stdbool.h|C-stdbool.h]] 을 받아서 bool, true, false 등으로 사용한다.
+
+일반적으로 C에서는 거짓을 `0`으로, 참은 `0이 아닌 수`로 정의하는데 불린은 이용하면 좀더 명확하게 표현 가능하다.
+```c
+#include <stdio.h>
+#include <stdbool.h>
+
+int main(int argc, char *argv[]) {
+    _Bool isTrue0 = 0;
+    _Bool isTrue1 = 0.5f;
+    _Bool isTrue2 = 7;
+    _Bool isTrue3 = -4;
+    _Bool isTrue4 = 1;
+    printf("=> %d\n", isTrue0);
+    printf("=> %d %d %d %d\n", isTrue1, isTrue2, isTrue3, isTrue4);
+}
+// => 0
+// => 1 1 1 1
+```
+
+## 참고
+*  **[[bool|C-Macro-bool]]**     ~ `_Bool` 래핑 매크로
+*  **[[true|C-Macro-true]]**       ~ 참 1
+*  **[[false|C-Macro-false]]**     ~ 거짓 0
