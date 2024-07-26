@@ -5,3 +5,6 @@
 # 투자일지
 * [참고사이트](https://blog.naver.com/PostView.naver?blogId=cha81656&logNo=222998388604)
 * [참고사이트](https://blog.naver.com/yyler1/222267589603)
+* [참고사이트](https://kimzzandol.tistory.com/8)
+* [참고사이트](https://goldtown.tistory.com/15)
+
