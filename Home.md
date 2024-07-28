@@ -1,7 +1,7 @@
 * 업무와 무관한 개인위키
 ---
 
-**[[주제별|Subject]]** | **[[문제해결|Issue]]** | **[[훑어보기|Glance]]** | **[[Xcode]]** | **[[주식|Stock]]**
+**[[주제별|Subject]]** | **[[문제해결|Issue]]** | **[[훑어보기|Glance]]** | **[[Xcode]]** | **[[주식|Stock]]** | **[[Favorites]]**
 
 ## Apple API
 | App Frameworks         | ──────────             | ──────────             | ──────────             |
