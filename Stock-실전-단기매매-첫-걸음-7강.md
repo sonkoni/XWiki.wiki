@@ -14,7 +14,7 @@
     * 추세지속신호: 삼각수렴
 
 
-<p align="center"><img src="./images/20240729a1.jpg" width="600"></p>
+<p align="center"><img src="./images/20240729a1.jpg" width="900"></p>
 
 
 ---------------------------------------------
