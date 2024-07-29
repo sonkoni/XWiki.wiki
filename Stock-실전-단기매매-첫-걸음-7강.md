@@ -16,7 +16,7 @@
 
 <p align="center"><img src="./images/20240729a1.jpg" width="900"></p>
 
-<p align="center"><img src="./images/20240729a2.jpg" width="600"></p>
+<p align="left"><img src="./images/20240729a2.jpg" width="600"></p>
 
 ## 차트 추세별 전략
 * 지수 상승추세 전략(기본적으로 지수이지만, 특정 테마일 수도 있을 듯)
