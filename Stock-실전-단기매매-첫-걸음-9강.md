@@ -24,7 +24,7 @@
 <p align="center"><img src="./images/20240730a1.jpg" width="900"></p>
 
 * 지지 저항라인 확인을 통한 매매 시나리오
-<p align="center"><img src="./images/20240730a2.jpg" width="900"></p>
+<p align="center"><img src="./images/20240730a2.jpg" width="600"></p>
 
 # 사례2
 * 17분 26초부터
