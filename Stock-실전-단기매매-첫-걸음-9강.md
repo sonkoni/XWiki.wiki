@@ -28,7 +28,7 @@
 
 # 사례2
 * 성우하이텍 2023년 4월 경
-<p align="left"><img src="./images/20240730a3.jpg" width="600"></p>
+<p align="left"><img src="./images/20240730a3.jpg" width="700"></p>
 
 # 사례3
 * 22분 31초부터
