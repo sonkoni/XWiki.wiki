@@ -21,10 +21,10 @@
 * 지지/저항라인(캔들 또는 이동평균선)은 첫 번째, 두 번째가 확률이 제일 높고 세 번째는 확률이 **떨어진다**.
 
 * 지지 저항라인 파악하기
-<p align="center"><img src="./images/20240730a1.jpg" width="900"></p>
+<p align="left"><img src="./images/20240730a1.jpg" width="900"></p>
 
 * 지지 저항라인 확인을 통한 매매 시나리오
-<p align="center"><img src="./images/20240730a2.jpg" width="900"></p>
+<p align="left"><img src="./images/20240730a2.jpg" width="600"></p>
 
 # 사례2
 * 17분 26초부터
