@@ -59,3 +59,5 @@
 * 이스트소프트 6월 5일, 미래생명자원 6월 5일
 
 <p align="left"><img src="./images/20240801a5.jpg" width="600"></p>
+
+<p align="left"><img src="./images/20240802a1.jpg" width="600"></p>
