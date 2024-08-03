@@ -48,3 +48,4 @@
 * 월봉으로 봤을 때, 양음(거래량이 줄어든 음봉)양 & 일봉상 추세유지, 중요한 가격대를 지켜주는 모습을 보이면 이때 매매하는 것을 장기 눌림목으로 보면될듯.
 
 <p align="left"><img src="./images/20240803a2.jpg" width="800"></p>
+<p align="left"><img src="./images/20240803a3.jpg" width="800"></p>
