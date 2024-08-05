@@ -4,4 +4,4 @@
     * 장전 시간외 8시 30분 - 시초가 예상, 매수하려고 했던 종목 뉴스 검색.
     * 2시 반쯤부터, 종가매수가능한 후보 추리기.
 
-<p align="left"><img src="./images/20240805a1.jpg" width="300"></p>
+<p align="left"><img src="./images/20240805a1.jpg" width="600"></p>
