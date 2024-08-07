@@ -1,2 +1,3 @@
 # 눌림목관련
 * [가장 확률 높은 매매법 눌림목 매매 공략법](https://m.blog.naver.com/daegu803/220730028397) ~ 대형주, 한달에 한번꼴
+    * [구글드라이브 PDF 파일](https://drive.google.com/file/d/18Jo-h4wTte8_j5U8ONmFkeL46JRs9jWF/view?usp=share_link)
