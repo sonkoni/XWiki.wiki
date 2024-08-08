@@ -13,10 +13,12 @@
 # 읽을만한 책
 * [책 잘 소개해주는 유튜버: 부자회사원](https://www.youtube.com/watch?v=wyXKcFTMlv4&list=PL9IdfGGjgLVVSGps6smpb8VjzxVmjsKKo)
 * 투자는 심리게임이다 - 앙드레 코스톨라니, 9.6, [동영상 소개](https://youtu.be/ru5Y0UbDGgw?si=DoQbYrSUTJarch0W), [YES24](https://m.yes24.com/Goods/Detail/123254145)
+* 현명한 투자자 1/2 - 벤저민 그레이엄, 9.4/9.5, [동영상 소개](https://youtu.be/Z3TTvoWEl28?si=YvTTz9IHoTcG8Ft_), [YES24](https://m.yes24.com/Goods/Detail/90299861)
 * 돈, 뜨겁게 사랑하고 차갑게 다루어라 - 앙드레 코스톨라니, 9.4, [동영상 소개](https://youtu.be/-7PNSj9m1XA?si=NUnUPZMl2MM0dLsp), [YES24](https://m.yes24.com/Goods/Detail/122532297)
 * 실전투자의 비밀 - 보컬 김형준, 9.3, [동영상 소개](https://youtu.be/7AzhuS3_egY?si=c5xaMdhtzssqmNuZ), [YES24](https://m.yes24.com/Goods/Detail/101700658)
 * 나의 월급 독립 프로젝트 - 유목민, 9.3, [동영상 소개](https://youtu.be/nNVtZtzlQ44?si=MYVFP-ybFKbsK_RQ), [YES24](https://m.yes24.com/Goods/Detail/114951396)
 * 월스트리트의 전설적인 시장분석가에게 배우는 주식투자 최적의 타이밍을 잡는 법 - 스탠 와인스타인, 9.3, [동영상 소개](https://youtu.be/DIX_KYtt1TQ?si=eWSgj8agTQi97PXC), [YES24](https://m.yes24.com/Goods/Detail/95873899)
+
 
 # 투자일지
 <details> 
