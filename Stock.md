@@ -12,8 +12,9 @@
 
 # 읽을만한 책
 * [책 잘 소개해주는 유튜버: 부자회사원](https://www.youtube.com/watch?v=wyXKcFTMlv4&list=PL9IdfGGjgLVVSGps6smpb8VjzxVmjsKKo)
-* 실전투자의 비밀 - 보컬 김형준, 9.3, [동영상 소개](https://youtu.be/7AzhuS3_egY?si=c5xaMdhtzssqmNuZ), [YES24](https://m.yes24.com/Goods/Detail/101700658)
 * 돈, 뜨겁게 사랑하고 차갑게 다루어라 - 앙드레 코스톨라니, 9.4, [동영상 소개](https://youtu.be/-7PNSj9m1XA?si=NUnUPZMl2MM0dLsp), [YES24](https://m.yes24.com/Goods/Detail/122532297)
+* 실전투자의 비밀 - 보컬 김형준, 9.3, [동영상 소개](https://youtu.be/7AzhuS3_egY?si=c5xaMdhtzssqmNuZ), [YES24](https://m.yes24.com/Goods/Detail/101700658)
+* 나의 월급 독립 프로젝트 - 유목민, 9.3, [동영상 소개](https://youtu.be/nNVtZtzlQ44?si=MYVFP-ybFKbsK_RQ), [YES24](https://m.yes24.com/Goods/Detail/114951396)
 
 # 투자일지
 <details> 
