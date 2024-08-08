@@ -10,6 +10,10 @@
 ## 주덕
 * [[실전 단기매매 첫 걸음|Stock-실전-단기매매-첫-걸음]]
 
+# 읽을만한 책
+* [책 잘 소개해주는 유튜버: 부자회사원](https://www.youtube.com/watch?v=wyXKcFTMlv4&list=PL9IdfGGjgLVVSGps6smpb8VjzxVmjsKKo)
+* ㅁㄴㅇㄹ
+
 # 투자일지
 <details> 
 <summary> 참고사이트 </summary>
