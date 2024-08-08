@@ -7,10 +7,10 @@
 
 # 자주보는 유튜브, 블로그정리
 ## 유튜브
-* 심플관심종목TV
-* 주덕
-* 부자회사원
-* 부자회사원
+* [심플관심종목TV](https://www.youtube.com/@user-ac7gn7xj7d) ~ 주식종합채널
+* [주덕](https://www.youtube.com/@joodeok) ~ 주식종합채널
+* [부자회사원](https://www.youtube.com/@부자회사원/videos) ~ 주식관련 지식
+* [주린희](https://www.youtube.com/@ju-rin-hee) ~ 보호예수일정 및 오늘의 특징주
 
 ## 블로그
 * [꿈많은아리동동](https://blog.naver.com/better_aridongdong/223521765426) ~ 오늘의 특징주
