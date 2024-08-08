@@ -12,7 +12,7 @@
 
 # 읽을만한 책
 * [책 잘 소개해주는 유튜버: 부자회사원](https://www.youtube.com/watch?v=wyXKcFTMlv4&list=PL9IdfGGjgLVVSGps6smpb8VjzxVmjsKKo)
-* ㅁㄴㅇㄹ
+* 실전투자의 비밀 - 보컬 김형준, [동영상 소개](https://youtu.be/7AzhuS3_egY?si=c5xaMdhtzssqmNuZ), [YES24](https://m.yes24.com/Goods/Detail/101700658) 
 
 # 투자일지
 <details> 
