@@ -1,9 +1,10 @@
-# 데일리 확인 사이트
-* [해외증시](https://finance.naver.com/world/)
-* [S&P 500 Map](https://finviz.com/map.ashx)
-* [investing.com](https://kr.investing.com/equities/nvidia-corp)
-* [bithumb](https://www.bithumb.com/react/trade/order/BTC-KRW)
-* [신용공여 잔고 추이](https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070)
+# 데일리 확인
+* 매일 확인
+    * [해외증시](https://finance.naver.com/world/)
+    * [S&P 500 Map](https://finviz.com/map.ashx)
+    * [investing.com](https://kr.investing.com/equities/nvidia-corp)
+    * [bithumb](https://www.bithumb.com/react/trade/order/BTC-KRW)
+    * [신용공여 잔고 추이](https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070)
 
 # 키움증권 HTS, MTS 다루기
 * [[검색|Stock-검색]]
