@@ -5,6 +5,7 @@
     * [investing.com](https://kr.investing.com/equities/nvidia-corp)
     * [bithumb](https://www.bithumb.com/react/trade/order/BTC-KRW)
     * [신용공여 잔고 추이](https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070)
+* [오늘의 특이종목 기록](https://docs.google.com/spreadsheets/d/1K039_0X0HlJPGTTwBkJh4KU9oSVUZjdoovRSIsyNxi4/edit?usp=share_link)
 
 # 키움증권 HTS, MTS 다루기
 * [[검색|Stock-검색]]
