@@ -30,7 +30,7 @@
     * 월스트리트의 전설적인 시장분석가에게 배우는 주식투자 최적의 타이밍을 잡는 법 - 스탠 와인스타인, 9.3, [동영상 소개](https://youtu.be/DIX_KYtt1TQ?si=eWSgj8agTQi97PXC), [YES24](https://m.yes24.com/Goods/Detail/95873899)
 
 # 투자용어 & 지식
-* 용어
+* [[용어|Stock-용어]]
 * 기타지식
 
 # 투자일지
