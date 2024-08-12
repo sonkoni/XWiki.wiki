@@ -1,0 +1,1 @@
+# [미국 CPI, PCE, PPI](https://www.kbam.co.kr/board/view/432?&boardCode=03&contentType=0&topYn=N#:~:text=CPI는%20소비자들이%20구매,많이%20받는%20지표이기도%20합니다.)
