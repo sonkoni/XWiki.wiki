@@ -1,1 +1,4 @@
 # [미국 CPI, PCE, PPI](https://www.kbam.co.kr/board/view/432?&boardCode=03&contentType=0&topYn=N#:~:text=CPI는%20소비자들이%20구매,많이%20받는%20지표이기도%20합니다.)
+* CPI(Consumer price index) - 소비자 물가지수
+* PCE(Personal Consumption Expenditure) - 개인소비지출
+* PPI(Producer Price Index) - 생산자물가지수 ~ 제조업자가 판매한 상품의 가격 변동을 측정합니다.
