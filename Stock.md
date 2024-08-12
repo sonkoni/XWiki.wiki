@@ -29,6 +29,10 @@
     * 나의 월급 독립 프로젝트 - 유목민, 9.3, [동영상 소개](https://youtu.be/nNVtZtzlQ44?si=MYVFP-ybFKbsK_RQ), [YES24](https://m.yes24.com/Goods/Detail/114951396)
     * 월스트리트의 전설적인 시장분석가에게 배우는 주식투자 최적의 타이밍을 잡는 법 - 스탠 와인스타인, 9.3, [동영상 소개](https://youtu.be/DIX_KYtt1TQ?si=eWSgj8agTQi97PXC), [YES24](https://m.yes24.com/Goods/Detail/95873899)
 
+# 투자용어 & 지식
+* 투자용어
+* 기타지식
+
 # 투자일지
 <details> 
 <summary> 참고사이트 </summary>
