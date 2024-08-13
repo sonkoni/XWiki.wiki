@@ -1,4 +1,6 @@
-# [미국 CPI, PCE, PPI](https://www.kbam.co.kr/board/view/432?&boardCode=03&contentType=0&topYn=N#:~:text=CPI는%20소비자들이%20구매,많이%20받는%20지표이기도%20합니다.)
+# Big Pharma(빅파마)는 제약∙바이오 의약품을 개발하면서 연간 매출액이 150억 달러(약 20조 원) 이상인 기업을 뜻한다.
+
+# 미국 [CPI, PCE, PPI](https://www.kbam.co.kr/board/view/432?&boardCode=03&contentType=0&topYn=N#:~:text=CPI는%20소비자들이%20구매,많이%20받는%20지표이기도%20합니다.)
 * CPI(Consumer price index) - 소비자 물가지수 ~ CPI는 소비자들이 구매하는 상품과 서비스들의 가격 변화를 보여주는 지표.
     * 발표 주기: 매월 둘째 주 화 or 목요일 (전월 지수)
     * 시장 영향력: ★★★ 높은 편
