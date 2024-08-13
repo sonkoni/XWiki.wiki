@@ -102,3 +102,6 @@ Josh가 본질적으로 말하고자 하는 것은 뇌가 그림으로 기억한
 대부분의 사람들은 하루에 3시간 이상 TV를 보며 아무런 인생 기술도 개발하지 않습니다.  
 그래서 이 방법이 당신에게 적합하다고 생각한다면, 시도해 보고 결과를 알려주세요.
 
+## 링크에 대한 원본 URL
+1. [링크 1](https://www.theclassroom.com/develop-photographic-memory-4476504.html)
+2. [링크 2](https://dailynlp.com/photographic-memory/)
