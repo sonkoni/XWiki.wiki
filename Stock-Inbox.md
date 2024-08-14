@@ -18,3 +18,6 @@
 
 # 뉴스검색
 * [날짜 제한](https://m.blog.naver.com/naver_search/223196830412)
+
+# 바이오
+* [[2024년 하반기 바이오 전망 & 바이오 관련 지식|Stock-Inbox-Bio]]
