@@ -33,7 +33,7 @@
 * [[용어|Stock-용어]]
 * 기타지식
 
-# 투자일지
+# 투자일지 & 매매근거
 <details> 
 <summary> 참고사이트 </summary>
  <hr>
