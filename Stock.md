@@ -6,6 +6,7 @@
     * [bithumb](https://www.bithumb.com/react/trade/order/BTC-KRW)
     * [신용공여 잔고 추이](https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070)
 * [오늘의 특이종목 기록](https://docs.google.com/spreadsheets/d/1K039_0X0HlJPGTTwBkJh4KU9oSVUZjdoovRSIsyNxi4/edit?usp=share_link)
+* 시간외 거래(상한가, 하한가) ~ 유상증자, 관리종목 등 악재 및 기타 호재를 파악하자.
 
 # 키움증권 HTS, MTS 다루기
 * [[검색|Stock-검색]]
